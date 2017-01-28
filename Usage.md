@@ -38,8 +38,6 @@ for options 2 and 4 you will not need to have a file called "ports" containing t
 
 ###Dnmap Server 
 
-Dnmap was developed by Seb Garcia, and all credit for this tool goes to him. 
-
-in order to use a dnmap server build one and make sure the server works, as there seems to be an issue with the twisted library in later debian releaes.
-if you want to import this scripts functions into your dnmap server, run the below command
+in order to use a dnmap server build create a server and make sure the Dnmap's server works, as there seems to be an issue with the twisted library in later debian release. I suggest using Kali for your server. 
+if you want to import these scripts functions into your dnmap server, run the below command
 wget https://raw.githubusercontent.com/royharoush/DistributedScanning/master/bashFunction.sh && source bashFunction.sh
