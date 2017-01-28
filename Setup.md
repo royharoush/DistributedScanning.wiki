@@ -18,3 +18,9 @@ Mind the values of the dnmap_server IP and port, as you might want to change the
 
 https://my.vultr.com/sshkeys/
 
+take a note of your SSH key ID.
+
+
+All done ! 
+
+### Modifying the script 
