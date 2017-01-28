@@ -16,9 +16,12 @@ it uses the following key component
 3. various small bash and python scripts(some or 3rd parties), that are responsible for the following functions. 
 
     3.1. retrieving information and executing commands on all of our scanners automatically. 
-    3.2. 
+
+    3.2. Parse large amount of various Nmap output files 
+
 ## How to setup:
 ### Vultr
+
 1. setup an account on Vultr and add some funds to it(for testing, even 5 dollars should be enough) 
 2. grab your API key from the account page and make sure you allow your IP address access to the API 
 https://my.vultr.com/settings/#settingsapi
@@ -76,6 +79,28 @@ next you will have to setup your nmnap command files. the time it will take to c
 for options 2 and 4 you will not need to have a file called "ports" containing the ports you want to scan. in options 1 and 3 you will specify the ports by either using -p or --top-ports XXX
 
 ![](https://i.imgur.com/W3yexzS.png)
+
+
+## Distributed Scan Functions explained 
+* function DistributedScan-commandFileCreate_1 - Creates a non evasive command file for dnmap
+* function DistributedScan-commandFileCreate_2 - Creates a mildly evasive command file for dnmap
+* function DistributedScan-commandFileCreate_3 - Creates a fairly evasive command file for dnmap
+* function DistributedScan-commandFileCreate_4 - Creates a a very evasive command file for dnmap
+* function DistributedScan-commandFileCreateInfo - Lists information about the different command filese and their creation
+* function DistributedScan-parseResults - Parse nmap output files, specifically Gnmap and XML Files output. after all is done the proccessed files will be compressed.
+* function DistributedScan-Setup - Installs several small utils to enable working with this project
+* function DistributedScan-vpsExecuteCommand - Executes a command on all of the scanners using PSSH 
+* function DistributedScan-vpsGetResults - Autoamtically connects to all the scanners and grabs the content of the /nmap_output/ folder 
+* function DistributedScan-vultrCreateScanners - Creates a specific amount of scanners in a specified location 
+* function DistributedScan-vultrDeleteScanners - Provided you with the command line to delete all your scanner, DOES NOT autoamtically deletes scanners.
+* function DistributedScan-vultrDnmapServerInfo - Show information on how best to setup a Dnmap server 
+* function DistributedScan-vultrGetAllserversCSV - Gets the entire infromation for all your Vultr instances ( not just scanners), in a very detaild CSV file. This will will also contain SSH passwords. This command also attempts to open the file using libreoffice. 
+* function DistributedScan-vultrGetAllserversLight - Prints the IP, SUBID and name of all your Vultr instances ( not just scanner), in CSV format on the terminal screen. 
+* function DistributedScan-vultrGetAllserversPrint - Printers all of the associted infromation with all your Vultr instances ( not just scanner), in a CSV format on the scree
+* function DistributedScan-vultrGetLocations  - Lists Vulter DC locations 
+* function DistributedScan-vultrGetScannersInfo - Gets the IP and the SUBID of all of your scanners. These are saved in 2 seperate files. 
+
+
 
 
 
