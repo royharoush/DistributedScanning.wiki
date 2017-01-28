@@ -9,6 +9,7 @@ https://my.vultr.com/settings/#settingsapi
     https://my.vultr.com/startup/
     the startup script should contain this script 
 
+
     https://github.com/royharoush/DistributedScanning/blob/master/vultrScannerStartupScript.sh
 
     Mind the values of the dnmap_server IP and port, as you might want to change these later.
