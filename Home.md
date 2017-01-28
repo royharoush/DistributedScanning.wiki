@@ -18,3 +18,6 @@ it uses the following key component
     3.1. retrieving information and executing commands on all of our scanners automatically. 
 
     3.2. Parse large amount of various Nmap output files 
+
+
+![](https://i.imgur.com/dGcrYvy.png)
