@@ -81,7 +81,7 @@ for options 2 and 4 you will not need to have a file called "ports" containing t
 ![](https://i.imgur.com/W3yexzS.png)
 
 
-## Distributed Scan Functions explained 
+### Distributed Scan Functions explained 
 * function DistributedScan-commandFileCreate_1 - Creates a non evasive command file for dnmap
 * function DistributedScan-commandFileCreate_2 - Creates a mildly evasive command file for dnmap
 * function DistributedScan-commandFileCreate_3 - Creates a fairly evasive command file for dnmap
