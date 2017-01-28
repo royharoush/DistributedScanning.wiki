@@ -1,5 +1,5 @@
 ##Using the script 
-you can either add this script to your bashrc file or just source it whenever you want to use it. after sourcing the file you'll see that when you type DistributedScanning and double tab, you will have all of the script functions available. 
+you can either add this script to your bashrc file or just source it whenever you want to use it. after sourcing the file you'll see that when you type DistributedScan and double tab, you will have all of the script functions available. 
 
 ![](https://i.imgur.com/81rCm8i.png)
 
