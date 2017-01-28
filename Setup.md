@@ -102,8 +102,23 @@ for options 2 and 4 you will not need to have a file called "ports" containing t
 
 
 
+###Dnmap Server 
+
+Dnmap was developed by Seb Garcia, and all credit for this tool goes to him. 
+
+in order to use a dnmap server build one and make sure the server works, as there seems to be an issue with the twisted library in later debian releaes.
+if you want to import this scripts functions into your dnmap server, run the below command
+wget https://raw.githubusercontent.com/royharoush/DistributedScanning/master/bashFunction.sh && source bashFunction.sh
 
 
+### other credits 
+This project uses various parsing scripts from multiple locations. all of the original authoers names have been kept in these scripts. 
 
+below is the list of scripts used for parsing:
+
+* GNX tools - https://bitbucket.org/memoryresident/gnxtools
+* Gnmap parser (slightly modified) - https://github.com/jasonjfrank/gnmap-parser
+* Nmap2Csv - tdebize at mail.com
+* json2csv- not sure where i pulled this off and the files didn't have any contact information. if you are the author and would like a mention please leave me a note. 
 
 
