@@ -1,3 +1,8 @@
+###Super quickstart
+if you already have Vultr setup and you just want to load the most current functions, run this oneliner (and don't forget to update your API key).
+
+`wget https://raw.githubusercontent.com/royharoush/DistributedScanning/master/bashFunction.sh && source bashFunction.sh && export VULTRAPIKEY="YOURAPIKEY"`
+
 ### Vultr
 
 1. setup an account on Vultr and add some funds to it(for testing, even 5 dollars should be enough) 
