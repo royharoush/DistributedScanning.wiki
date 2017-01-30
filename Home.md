@@ -14,7 +14,7 @@ it uses the following key component
 
 2. Dnmap - distributed nmap framework, to manage our nmap scans across multiple systems
 
-3. various small bash and python scripts(some or 3rd parties), that are responsible for the following functions. 
+3. various small bash and python scripts(some from 3rd parties), that are responsible for the following functions. 
 
     3.1. retrieving information and executing commands on all of our scanners automatically. 
 
