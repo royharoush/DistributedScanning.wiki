@@ -1,7 +1,7 @@
 ###Super quickstart
 if you already have Vultr setup and you just want to load the most current functions, run this oneliner (and don't forget to update your API key).
 
-`wget https://raw.githubusercontent.com/royharoush/DistributedScanning/master/bashFunction.sh && source bashFunction.sh && export VULTRAPIKEY="YOURAPIKEY"`
+`wget https://raw.githubusercontent.com/royharoush/DistributedScanning/master/bashFunction.sh -O bashFunction.sh && source bashFunction.sh && export VULTRAPIKEY="YOURAPIKEY"`
 
 ### Vultr
 
